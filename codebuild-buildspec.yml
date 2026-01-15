@@ -22,7 +22,7 @@ phases:
                 \"input_s3_url\":\"s3://sagemaker-us-west-2-583558296381/from-idea-to-prod/xgboost/input/bank-additional-full.csv\", \
                 \"feature_group_name\":\"from-idea-to-prod-17-09-05-47\", \
                 \"model_package_group_name\":\"mlops-01-15-01-59-28-p-bsq0kz6cpjfh\",\
-                \"pipeline_name_prefix\":\"from-idea-to-prod-pipeline-15-01-53-17\",\
+                \"pipeline_name_prefix\":\"from-idea-to-prod-pipeline-15-01-53-17-1\",\
                 \"role\":\"arn:aws:iam::361769556310:role/Admin\",\
                 \"tracking_server_arn\":\"arn:aws:sagemaker:us-east-1:361769556310:mlflow-app/app-3RR7FX56XWCT\", \
                 \"region\":\"${AWS_REGION}\", \
